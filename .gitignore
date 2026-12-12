@@ -1,0 +1,17 @@
+.venv/
+.tmp/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.coverage
+data/
+agent-data/
+dist/
+build/
+web/node_modules/
+web/dist/
+.env
+*.sqlite*
+*.log
